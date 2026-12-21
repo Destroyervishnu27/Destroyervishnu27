@@ -61,9 +61,9 @@
 |---|---|---|
 | 📥 **[ReelVault](https://play.google.com/store/apps/details?id=com.crackersandgamerstech.reelvault)** | **Live on Google Play.** Saves Instagram reels and posts from a pasted or shared link | Flutter, Firebase |
 | 🎓 **LearnVerse** | Online learning platform inspired by W3Schools, with **9 Spring Boot microservices** | Java 21, Spring Boot, Kafka, Redis, Elasticsearch, PostgreSQL, Docker, React + TS |
-| 🛒 **Gurgalli Mart** | Grocery and wholesale delivery platform: Customer, Wholesaler, Delivery and Admin apps plus a web admin panel, zone-based delivery and dual pricing | Flutter monorepo, shared Dart package, Firebase |
-| 💘 **PairUp** | Dating app with swipe matching, plus an admin mobile app and web panel | Flutter, Firebase |
-| 🏥 **HMS UI** | Front end for a Hospital Management System (patient categories, service masters) | JavaScript |
+| 🛒 **[Gurgalli Mart](https://github.com/Destroyervishnu27/gurgalli-mart)** | Grocery and wholesale delivery platform: Customer, Wholesaler, Delivery and Admin apps plus a web admin panel, zone-based delivery and dual pricing | Flutter monorepo, shared Dart package, Firebase |
+| 💘 **[PairUp](https://github.com/Destroyervishnu27/pairup)** | Dating app with swipe matching, plus an admin mobile app and web panel | Flutter, Firebase |
+| 🏥 **[HMS UI](https://github.com/Destroyervishnu27/HmsUI)** | Hospital Management System dashboard with protected routes, reusable CRUD master modules and CI | React 19, Vite, Vitest, GitHub Actions |
 | 🥛 **SSD Farm** | Milk delivery system with 3 apps (Admin, Customer, Delivery Boy), mobile-number login and role-based access | Flutter, Firebase Auth, Firestore |
 | 🧵 **Loomcraft E-commerce** | Full e-commerce site and 14-section admin panel for a home-textiles brand in Panipat | HTML, CSS, JavaScript |
 | ❤️ **Infinity World Welfare Foundation** | NGO website with an admin panel, deployed on Netlify | HTML, JS, Netlify |
