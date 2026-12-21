@@ -1,87 +1,74 @@
 <h1 align="center">Hi, I'm Vishnu 👋</h1>
-<h3 align="center">Full-Stack & Mobile Developer · Flutter · Java Spring Boot · React · Firebase</h3>
+<h3 align="center">Staff Engineer at Radisys India · Backend · Java, Spring Boot, Kafka, Kubernetes</h3>
 
 <p align="center">
   <a href="https://www.linkedin.com/in/vishnu-saini-6a8703a8/"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" /></a>
-  <a href="https://play.google.com/store/apps/details?id=com.crackersandgamerstech.reelvault"><img src="https://img.shields.io/badge/Google_Play-414141?style=for-the-badge&logo=google-play&logoColor=white" /></a>
 </p>
 
 ---
 
-### 🚀 About Me
+### About me
 
-- 💼 Developer at **Infinity World Technology Pvt Ltd**, building full-stack web apps and platforms
-- 📱 I build **cross-platform mobile apps** (Android + iOS) with **Flutter & Firebase**, and one of them is live on Google Play
-- 🏗️ I design **microservice backends** with **Java 21 + Spring Boot**, Kafka, Redis and PostgreSQL
-- 🤝 I volunteer as a developer for **Infinity World Welfare Foundation**, an NGO in Jaipur
-- 🇮🇳 Based in India · Open to full-time roles and freelance projects
+- Staff Engineer at **Radisys India** (a Jio Platforms company), Gurugram. Joined in 2022 as Lead Engineer, promoted in Dec 2025
+- 12+ years in software. Started with Android apps in 2014 and moved to backend work in 2019
+- These days I work on a telecom CPaaS platform (voice, call recording, CDR, file transfer) running as Java microservices on Kubernetes and OpenShift
+- From 2022 to 2025 I built Spring Boot microservices for Reliance Jio's e-commerce catalogue and ad platform
+
+### What I work on
+
+- **PostgreSQL HA on Kubernetes:** Crunchy Postgres Operator upgrade to 6.0.1 with IPv4/IPv6 dual-stack, zero-downtime upgrade and rollback tooling, Patroni and pgBackRest tuning
+- **Reactive backend services:** Java 17, Spring WebFlux and Project Reactor, with log tracing carried through Reactor Context
+- **Monitoring:** replication and sequence-gap checks with Prometheus alerts, Grafana dashboards
+- **Security fixes:** pen-test and CVE remediation, non-root containers, AES encryption for stored credentials
+- **Event pipelines:** Kafka (with Kerberos), Elasticsearch search and reports, Redis caching
 
 ---
 
-### 🛠️ Tech Stack
-
-**Mobile**
-![Flutter](https://img.shields.io/badge/Flutter-02569B?style=flat-square&logo=flutter&logoColor=white)
-![Dart](https://img.shields.io/badge/Dart-0175C2?style=flat-square&logo=dart&logoColor=white)
-![Android](https://img.shields.io/badge/Android-3DDC84?style=flat-square&logo=android&logoColor=white)
-![iOS](https://img.shields.io/badge/iOS-000000?style=flat-square&logo=apple&logoColor=white)
+### Tech I use
 
 **Backend**
-![Java](https://img.shields.io/badge/Java_21-ED8B00?style=flat-square&logo=openjdk&logoColor=white)
+![Java](https://img.shields.io/badge/Java_17-ED8B00?style=flat-square&logo=openjdk&logoColor=white)
 ![Spring Boot](https://img.shields.io/badge/Spring_Boot-6DB33F?style=flat-square&logo=springboot&logoColor=white)
+![Spring WebFlux](https://img.shields.io/badge/Spring_WebFlux-6DB33F?style=flat-square&logo=spring&logoColor=white)
 ![Kafka](https://img.shields.io/badge/Apache_Kafka-231F20?style=flat-square&logo=apachekafka&logoColor=white)
-![Redis](https://img.shields.io/badge/Redis-DC382D?style=flat-square&logo=redis&logoColor=white)
-![Elasticsearch](https://img.shields.io/badge/Elasticsearch-005571?style=flat-square&logo=elasticsearch&logoColor=white)
+![Python](https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white)
 
-**Frontend**
-![React](https://img.shields.io/badge/React-20232A?style=flat-square&logo=react&logoColor=61DAFB)
-![TypeScript](https://img.shields.io/badge/TypeScript-3178C6?style=flat-square&logo=typescript&logoColor=white)
-![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=flat-square&logo=javascript&logoColor=black)
-![HTML5](https://img.shields.io/badge/HTML5-E34F26?style=flat-square&logo=html5&logoColor=white)
-![CSS3](https://img.shields.io/badge/CSS3-1572B6?style=flat-square&logo=css3&logoColor=white)
-
-**Database & Cloud**
-![Firebase](https://img.shields.io/badge/Firebase-FFCA28?style=flat-square&logo=firebase&logoColor=black)
+**Data**
 ![PostgreSQL](https://img.shields.io/badge/PostgreSQL-4169E1?style=flat-square&logo=postgresql&logoColor=white)
+![Elasticsearch](https://img.shields.io/badge/Elasticsearch-005571?style=flat-square&logo=elasticsearch&logoColor=white)
+![Redis](https://img.shields.io/badge/Redis-DC382D?style=flat-square&logo=redis&logoColor=white)
+![MongoDB](https://img.shields.io/badge/MongoDB-47A248?style=flat-square&logo=mongodb&logoColor=white)
+![Couchbase](https://img.shields.io/badge/Couchbase-EA2328?style=flat-square&logo=couchbase&logoColor=white)
+
+**Platform**
+![Kubernetes](https://img.shields.io/badge/Kubernetes-326CE5?style=flat-square&logo=kubernetes&logoColor=white)
+![OpenShift](https://img.shields.io/badge/OpenShift-EE0000?style=flat-square&logo=redhatopenshift&logoColor=white)
+![Helm](https://img.shields.io/badge/Helm-0F1689?style=flat-square&logo=helm&logoColor=white)
 ![Docker](https://img.shields.io/badge/Docker-2496ED?style=flat-square&logo=docker&logoColor=white)
-![Netlify](https://img.shields.io/badge/Netlify-00C7B7?style=flat-square&logo=netlify&logoColor=white)
+![Prometheus](https://img.shields.io/badge/Prometheus-E6522C?style=flat-square&logo=prometheus&logoColor=white)
+![Grafana](https://img.shields.io/badge/Grafana-F46800?style=flat-square&logo=grafana&logoColor=white)
 
 **Tools**
 ![Git](https://img.shields.io/badge/Git-F05032?style=flat-square&logo=git&logoColor=white)
-![GitHub](https://img.shields.io/badge/GitHub-181717?style=flat-square&logo=github&logoColor=white)
-![VS Code](https://img.shields.io/badge/VS_Code-007ACC?style=flat-square&logo=visualstudiocode&logoColor=white)
+![SonarQube](https://img.shields.io/badge/SonarQube-4E9BCD?style=flat-square&logo=sonarqube&logoColor=white)
 ![Jira](https://img.shields.io/badge/Jira-0052CC?style=flat-square&logo=jira&logoColor=white)
-![Confluence](https://img.shields.io/badge/Confluence-172B4D?style=flat-square&logo=confluence&logoColor=white)
+![Azure DevOps](https://img.shields.io/badge/Azure_DevOps-0078D7?style=flat-square&logo=azuredevops&logoColor=white)
 
 ---
 
-### 📂 Featured Projects
+### Side projects
+
+Work code stays private, so these are things I build in my own time.
 
 | Project | What it is | Tech |
 |---|---|---|
-| 📥 **[ReelVault](https://play.google.com/store/apps/details?id=com.crackersandgamerstech.reelvault)** | **Live on Google Play.** Saves Instagram reels and posts from a pasted or shared link | Flutter, Firebase |
-| 🎓 **LearnVerse** | Online learning platform inspired by W3Schools, with **9 Spring Boot microservices** | Java 21, Spring Boot, Kafka, Redis, Elasticsearch, PostgreSQL, Docker, React + TS |
-| 🛒 **[Gurgalli Mart](https://github.com/Destroyervishnu27/gurgalli-mart)** | Grocery and wholesale delivery platform: Customer, Wholesaler, Delivery and Admin apps plus a web admin panel, zone-based delivery and dual pricing | Flutter monorepo, shared Dart package, Firebase |
-| 💘 **[PairUp](https://github.com/Destroyervishnu27/pairup)** | Dating app with swipe matching, plus an admin mobile app and web panel | Flutter, Firebase |
-| 🏥 **[HMS UI](https://github.com/Destroyervishnu27/HmsUI)** | Hospital Management System dashboard with protected routes, reusable CRUD master modules and CI | React 19, Vite, Vitest, GitHub Actions |
-| 🥛 **SSD Farm** | Milk delivery system with 3 apps (Admin, Customer, Delivery Boy), mobile-number login and role-based access | Flutter, Firebase Auth, Firestore |
-| 🧵 **Loomcraft E-commerce** | Full e-commerce site and 14-section admin panel for a home-textiles brand in Panipat | HTML, CSS, JavaScript |
-| ❤️ **Infinity World Welfare Foundation** | NGO website with an admin panel, deployed on Netlify | HTML, JS, Netlify |
-| 💻 **CodeNexus** | Website for an IT training centre (Java, Spring Boot, Microservices, AI tracks) with video lessons | HTML, CSS, JS |
+| **[Gurgalli Mart](https://github.com/Destroyervishnu27/gurgalli-mart)** | Grocery and wholesale delivery platform: customer, wholesaler, delivery and admin apps plus a web admin panel | Flutter, Firebase, Cloud Functions |
+| **[PairUp](https://github.com/Destroyervishnu27/pairup)** | Dating app with an admin mobile app and web panel | Flutter, Firebase |
+| **[HMS UI](https://github.com/Destroyervishnu27/HmsUI)** | Hospital management dashboard with protected routes and reusable CRUD modules | React 19, Vite, Vitest, GitHub Actions |
 
 ---
-
-### 📊 GitHub Stats
 
 <p align="center">
   <img height="165" src="https://github-readme-stats.vercel.app/api?username=Destroyervishnu27&show_icons=true&theme=tokyonight" />
   <img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=Destroyervishnu27&layout=compact&theme=tokyonight" />
 </p>
-
-<p align="center">
-  <img src="https://streak-stats.demolab.com?user=Destroyervishnu27&theme=tokyonight" />
-</p>
-
----
-
-<p align="center">⭐ Thanks for visiting. Feel free to reach out for collaboration or job opportunities!</p>
